@@ -106,6 +106,5 @@ bash -n kino-cleaner install.sh uninstall.sh
 
 Los reportes de errores y mejoras son bienvenidos. Antes de agregar una operación de limpieza, documentá exactamente qué rutas modifica, cómo detecta que son seguras y qué confirmación requiere.
 
-## Licencia
 
-MIT. Ver [LICENSE](LICENSE).
+
